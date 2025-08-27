@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=ProbarAlumno
+comment0.text=\r\n\ La\ clase\ ProbarAlumno\ permite\ crear\ y\ probar\ objetos\ de\ la\ clase\ {@link\ Alumno}.\r\n\ \r\n\ Crea\ instancias\ de\ alumnos,\ asigna\ notas,\ muestra\ su\ informaci\u00F3n\r\n\ y\ verifica\ la\ salida\ de\ algunos\ m\u00E9todos\ como\ {@code\ apeYNom()}\ y\ {@code\ mostrar()}.\r\n\ \r\n\ @see\ Alumno\r\n\ \r\n\ @author\ Gustavo\ Montes\ Palavecino\r\n\ @version\ 1.0.0\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

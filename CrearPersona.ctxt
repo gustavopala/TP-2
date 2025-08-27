@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=CrearPersona
+comment0.text=\r\n\ La\ clase\ CrearPersona\ contiene\ el\ m\u00E9todo\ main\ para\ ejecutar\ \r\n\ un\ programa\ de\ prueba\ que\ instancia\ un\ objeto\ de\ la\ clase\ {@link\ Persona}\r\n\ y\ muestra\ su\ informaci\u00F3n\ en\ consola.\r\n\ \r\n\ @author\ Gustavo\ Montes\ Palavecino\r\n\ @version\ 1.0.0\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment1.text=\r\n\ M\u00E9todo\ principal\ que\ crea\ una\ persona\ de\ ejemplo,\ testea\ metodos\ e\ imprime\r\n\ sus\ datos\ utilizando\ el\ m\u00E9todo\ {@link\ Persona\#mostrar()}.\r\n\r\n\ @param\ args\ Argumentos\ de\ l\u00EDnea\ de\ comandos\ (no\ utilizados\ en\ este\ ejemplo).\r\n
+numComments=2

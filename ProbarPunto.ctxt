@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=ProbarPunto
+comment0.text=\r\n\ La\ clase\ ProbarPunto\ contiene\ el\ m\u00E9todo\ main\ para\ probar\ la\ clase\ {@link\ Punto}.\r\n\ \r\n\ Se\ crean\ instancias\ de\ puntos,\ se\ muestran\ sus\ coordenadas\ iniciales,\r\n\ se\ desplazan\ y\ se\ muestran\ nuevamente\ para\ verificar\ que\ los\ m\u00E9todos\r\n\ de\ la\ clase\ Punto\ funcionan\ correctamente.\r\n\ \r\n\ \r\n\ \r\n\ @author\ Gustavo\ Montes\ Palavecino\r\n\ @version\ 1.0.0\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

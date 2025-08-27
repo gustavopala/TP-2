@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Punto
+comment0.text=\r\n\ La\ clase\ Punto\ representa\ un\ punto\ en\ el\ plano\ cartesiano\r\n\ con\ coordenadas\ {@code\ x}\ e\ {@code\ y}.\r\n\ \r\n\ Permite\ crear\ puntos,\ desplazarlos,\ mostrar\ sus\ coordenadas\r\n\ y\ obtenerlas\ como\ un\ String\ formateado.\r\n\ \r\n\ @author\ Gustavo\ Montes\ Palavecino\r\n\ @version\ 1.0.0\r\n
+comment1.params=
+comment1.target=Punto()
+comment1.text=\r\n\ Constructor\ por\ defecto\ que\ crea\ un\ punto\ en\ el\ origen\ (0,0).\r\n
+comment2.params=p_x\ p_y
+comment2.target=Punto(double,\ double)
+comment2.text=\r\n\ Constructor\ que\ crea\ un\ punto\ con\ coordenadas\ especificadas.\r\n\ \r\n\ @param\ p_x\ coordenada\ X\ del\ punto\r\n\ @param\ p_y\ coordenada\ Y\ del\ punto\r\n
+comment3.params=
+comment3.target=double\ getX()
+comment4.params=
+comment4.target=double\ getY()
+comment5.params=p_x
+comment5.target=void\ setX(double)
+comment6.params=p_y
+comment6.target=void\ setY(double)
+comment7.params=p_dx\ p_dy
+comment7.target=void\ desplazar(double,\ double)
+comment7.text=\r\n\ Desplaza\ el\ punto\ sumando\ los\ valores\ indicados\ a\ las\ coordenadas.\r\n\ \r\n\ @param\ p_dx\ desplazamiento\ en\ X\r\n\ @param\ p_dy\ desplazamiento\ en\ Y\r\n
+comment8.params=
+comment8.target=void\ mostrar()
+comment8.text=\r\n\ Muestra\ en\ consola\ las\ coordenadas\ del\ punto.\r\n
+comment9.params=
+comment9.target=java.lang.String\ coordenadas()
+comment9.text=\r\n\ Devuelve\ las\ coordenadas\ del\ punto\ como\ un\ String\ formateado\ "(x,\ y)".\r\n\ \r\n\ @return\ String\ con\ las\ coordenadas\r\n
+numComments=10

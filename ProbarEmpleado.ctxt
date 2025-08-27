@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=ProbarEmpleado
+comment0.text=\r\n\ La\ clase\ ProbarEmpleado\ contiene\ el\ m\u00E9todo\ main\ para\ probar\ la\ clase\ {@link\ Empleado}.\r\n\ \r\n\ Se\ crea\ un\ objeto\ de\ tipo\ Empleado,\ se\ muestra\ su\ informaci\u00F3n\ en\ l\u00EDnea\ y\r\n\ tambi\u00E9n\ se\ imprime\ de\ forma\ detallada\ mediante\ el\ m\u00E9todo\ {@link\ Empleado\#mostrar()}.\r\n\ \r\n\ Esta\ clase\ sirve\ como\ programa\ de\ prueba\ (driver)\ para\ verificar\ el\ funcionamiento\r\n\ de\ la\ clase\ Empleado.\r\n\ \r\n\ \r\n\ @author\ Gustavo\ Montes\ Palavecino\r\n\ @version\ 1.0.0\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

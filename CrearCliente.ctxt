@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=CrearCliente
+comment0.text=\r\n\ La\ clase\ CrearCliente\ contiene\ el\ m\u00E9todo\ main\ que\ se\ utiliza\r\n\ para\ probar\ el\ funcionamiento\ de\ la\ clase\ {@link\ Cliente}.\r\n\ \r\n\ Crea\ un\ cliente\ de\ ejemplo,\ muestra\ su\ informaci\u00F3n,\ modifica\ su\ saldo\ \r\n\ utilizando\ diferentes\ m\u00E9todos\ y\ finalmente\ prueba\ el\ m\u00E9todo\ {@link\ Cliente\#apeYnom()}.\r\n\ \r\n\ Sirve\ como\ clase\ de\ prueba\ (driver)\ para\ verificar\ que\ la\ clase\ Cliente\ \r\n\ funciona\ correctamente.\r\n\ \r\n\ @author\ Gustavo\ Montes\ Palavecino\r\n\ @version\ 1.0.0\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

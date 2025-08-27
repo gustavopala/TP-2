@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=ProbarLaboratorio
+comment0.text=\r\n\ La\ clase\ ProbarLaboratorio\ contiene\ el\ m\u00E9todo\ main\ que\ se\ utiliza\r\n\ para\ probar\ el\ funcionamiento\ de\ la\ clase\ {@link\ Laboratorio}.\r\n\ \r\n\ Crea\ dos\ laboratorios\ de\ ejemplo\ (uno\ con\ compra\ m\u00EDnima\ y\ d\u00EDa\ de\ entrega\r\n\ y\ otro\ sin\ esos\ datos)\ y\ luego\ modifica\ algunos\ valores\ para\ mostrar\r\n\ los\ resultados\ en\ consola.\r\n\ \r\n\ @author\ Gustavo\ Montes\ Palavecino\r\n\ @version\ 1.0.0\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment1.text=\r\n\ M\u00E9todo\ principal\ que\ ejecuta\ las\ pruebas\ de\ la\ clase\ {@link\ Laboratorio}.\r\n\ \r\n\ @param\ args\ Argumentos\ de\ l\u00EDnea\ de\ comandos\ (no\ utilizados\ en\ este\ programa).\r\n
+numComments=2
